@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-22T14:45:42.864Z",
+        "reason": "The three hidden specialty photos are tab states; each shows when its tab is chosen."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-22T14:45:44.264Z",
+        "reason": "Sections .spec/.tech have section padding plus .wrap gutters; .foot__legal has 22px padding above its border."
+      }
+    ]
+  }
+}
